@@ -12,15 +12,15 @@
 <table>
      </tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=javascript" alt="icon" width="65" height="65" />
       <br>Javascript
     </td>
        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65" alt="GitHub" />
+        <img src="https://skillicons.dev/icons?i=github" width="65" height="65" alt="GitHub" />
       <br>Github
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" width="65" height="65" alt="Python" />
+        <img src="https://skillicons.dev/icons?i=python" width="65" height="65" alt="Python" />
       <br>Python
     </td>
     <td align="center" width="96">
